@@ -43,8 +43,6 @@ The active address range for each interface depends on the position of its corre
 ├── documentation/
 │   └── 8086_System_Documentation.pdf
 │
-├── easyeda-files/
-│   └── Original EasyEDA project files
 │
 └── README.md
 ```
@@ -60,7 +58,6 @@ This repository contains:
 
 - PDF file with the electrical schematics.
 - PDF file with the project documentation.
-- Original EasyEDA project files.
 
 ## Project Status
 
