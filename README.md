@@ -1,43 +1,38 @@
 # 8086 Microprocessor System
 
-## Overview
+## Project Overview
 
-This project involves the design and implementation of a microprocessor-based system using the Intel 8086 processor. The circuit was designed in EasyEDA as part of the Microprocessors course.
+This project consists of designing a microprocessor-based system using the Intel 8086 microprocessor. The project was developed in EasyEDA as part of the Microprocessors course (2025–2026).
 
-The system includes memory modules, programmable interface circuits and input/output devices.
+The system includes memory modules, serial and parallel communication interfaces, and several input/output devices.
 
-## System Architecture
+## Project Requirements
 
-The project is organized into four main schematic sections:
+The designed microsystem includes the following components:
 
-- **CPU and Bus** – Intel 8086 microprocessor and system bus connections.
-- **Memory** – EPROM and SRAM memory circuits.
-- **Peripheral Interfaces** – 8251 USART and 8255 Programmable Peripheral Interface.
-- **Input/Output** – Keypad, LEDs and 7-segment displays.
+- Intel 8086 microprocessor as the central processing unit.
+- 64 KB EPROM memory using 27C2048 circuits.
+- 32 KB SRAM memory using 62512 circuits.
+- 8251 serial interface.
+- 8255 parallel interface.
+- A mini-keyboard with 9 contacts.
+- 10 LEDs.
+- A 4-digit 7-segment display module.
 
-## Main Components
+## I/O Address Configuration
 
-| Component | Description |
-|---|---|
-| Intel 8086 | 16-bit microprocessor |
-| 27C2048 | EPROM memory |
-| 62512 | SRAM memory |
-| 8251 | Programmable communication interface (USART) |
-| 8255 | Programmable peripheral interface (PPI) |
-| Keypad | User input |
-| LEDs | Visual output |
-| 7-segment displays | Numeric output |
+The peripheral interfaces use the following address ranges:
 
-## Address Configuration
+| Interface | Address range | Selection |
+|---|---|---|
+| 8251 (Serial) | 0CF0H–0CF2H | S1 |
+| 8251 (Serial) | 0DF0H–0DF2H | S1 |
+| 8255 (Parallel) | 0D50H–0D56H | S2 |
+| 8255 (Parallel) | 0B50H–0B56H | S2 |
 
-The project includes the following I/O address configurations:
+The active address range for each interface depends on the position of its corresponding switch.
 
-- **8251:** 0CF0H–0CF2H or 0DF0H–0DF2H, selected using switch S1.
-- **8255:** 0D50H or 0B50H.
-
-The address lines A0–A13 are connected, while A14 and A15 are tied to GND, according to the project requirements.
-
-## Repository Structure
+## Project Structure
 
 ```text
 8086-Microprocessor-System/
@@ -49,23 +44,24 @@ The address lines A0–A13 are connected, while A14 and A15 are tied to GND, acc
 │   └── 8086_System_Documentation.pdf
 │
 ├── easyeda-files/
-│   └── Original project files
+│   └── Original EasyEDA project files
 │
 └── README.md
 ```
 
 ## Tools Used
 
-- EasyEDA – Electronic circuit design and schematic capture.
-- Intel 8086 – Microprocessor architecture.
+- **EasyEDA** – Schematic design and electronic circuit development.
+- **Intel 8086** – Main microprocessor.
 
-## Project Documentation
+## Project Files
 
-The repository includes:
-- Complete electrical schematics in PDF format.
-- Project documentation describing the design.
+This repository contains:
+
+- PDF file with the electrical schematics.
+- PDF file with the project documentation.
 - Original EasyEDA project files.
 
 ## Project Status
 
-The project was developed as part of the Microprocessors course (2026–2027).
+Developed as an academic project for the Microprocessors course, 2026–2027.
